@@ -1,0 +1,11 @@
+Algoritmo  costo_por_tarifa
+	Definir  horastrabajadas, precioporhora, contancia Como Real; 
+	
+	Escribir "digitar las horas trabajadas"
+	Leer  horastrabajadas
+	Escribir "digitar el monto por hora"
+	Leer precioporhora
+	costancia <- horastrabajadas * precioporhora
+	Escribir " el salario es; " , costancia
+	
+FinAlgoritmo

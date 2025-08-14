@@ -1,0 +1,19 @@
+Algoritmo SUM
+		
+	definir 	num1,num2,num3,num4,num5, resp como real;
+	//* Por suma de cinco números 
+	escribir "estimado usuario, ingrese el primer número";
+	Leer num1 ;
+	escribir " estimado usuario, ingrese el segundo número";
+	Leer num2 ;
+	escribir " estimado usuario, ingrese el tercer número";
+	Leer num3 ;
+	escribir " estimado usuario, ingrese el cuarto número";
+	Leer num4 ;
+	escribir " estimado usuario, ingrese el quinto número";
+	Leer num5 ;
+	resp<- num1+num2+num3+num4+num5 ;
+	escribir " estimado usuario, este es el resultado de la suma de los cinco números "; 
+	escribir resp ;
+	
+finalgoritmo

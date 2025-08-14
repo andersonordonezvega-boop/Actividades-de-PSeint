@@ -1,0 +1,28 @@
+Algoritmo promedio_de_notas
+	
+	Definir  nota1, nota2, nota3,  promedio Como Real
+	
+	
+	Escribir "ingrese el valor de la nota1: "
+	Leer  nota1
+
+	Escribir "ingresar el  valor de la nota2"
+	Leer nota2
+	
+	Escribir "ingrese el valor de la nota1: "
+	Leer nota3
+	
+	promedio <- (nota1 + nota2 + nota3 ) / 3
+	
+	Escribir  "procedimeinto: " promedio
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+FinAlgoritmo

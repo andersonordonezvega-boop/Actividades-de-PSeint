@@ -1,0 +1,14 @@
+Algoritmo  CalcularTotalServicios
+	 
+		Definir consumo1, consumo2, consumo3, total Como Real;
+		
+		Escribir "Ingrese el consumo del servicio 1: ";
+		Leer consumo1;
+		
+		Escribir "Ingrese el consumo del servicio 2: ";
+		Leer consumo2;
+		
+		total <- consumo1 + consumo2 
+		
+		Escribir "El total a pagar es: ", total;
+FinAlgoritmo 

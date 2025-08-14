@@ -1,0 +1,23 @@
+
+	Algoritmo edad_3_personas
+		
+		definir año_1, año_2,año_3, año_actual, edad1,edad2,edad3 Como Entero;
+		Escribir "Ingrese año dactual" ; Leer año_actual
+		
+		Escribir " digite el año de nacimiento de la priema  persona" ; Leer año_1
+		edad1 <- año_actual - año_1
+		
+		Escribir " digite el año de nacimiento de la segunda  persona" ; Leer año_2
+		edad2 <- año_actual - año_2
+		
+		Escribir " digite el año de nacimiento de la tercera persona" ; Leer año_3
+		edad3 <- año_actual - año_3
+		
+		
+		Escribir " la edad de la primera persona es:" edad1, "años" 
+		Escribir " la edad de la primera persona es:" edad2, "años"
+		Escribir " la edad de la primera persona es:" edad3, "años"
+	
+	
+
+FinAlgoritmo

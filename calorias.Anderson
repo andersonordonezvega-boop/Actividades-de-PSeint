@@ -1,0 +1,35 @@
+Algoritmo calorias 
+	Escribir   "El total de calorias  del dia lunes: "
+	leer  caloriasLunes
+	Escribir   "El total de calorias del dia marte: "
+	
+	Leer caloriasMartes
+	
+	Escribir   "El total de calorias de dia miercoles"
+	
+	
+	Leer caloriasMiercoles
+	
+	Escribir   "El total de  calorias del dia jueves"
+	
+	Leer caloriasJueves
+	
+	Escribir   "El total de calorias del dia viernes "
+	
+	Leer caloriasViernes
+	
+	Escribir   "El total de calorias del dia sabado: "
+	
+	Leer coloriasSabado
+	
+	Escribir   "El total de calorias del dia domingo"
+	Leer coloriasDomingo
+	
+	totalcalorias<- caloriasLunes + caloriasMartes + caloriasMiercoles + caloriasJueves + caloriasViernes + caloriasSabado + caloriasDomingo
+    promediocalorias <- totalcalorias/ 7
+	
+	Escribir "El total de calorias de la semana es: ", totalcalorias
+	Escribir "El promedio semanal de calorias es: ", promediocalorias
+	
+	
+FinAlgoritmo

@@ -1,0 +1,11 @@
+Algoritmo area_rentangurar 
+	
+	Definir base, altura, area Como Entero
+	Escribir " increse base del rectangulo; "
+	Leer  base
+	Escribir " increse altura  del rectangulo; "
+	Leer  altura
+	// Proceso 
+	area = base*altura;
+	Escribir  "el area es;" area
+FinAlgoritmo

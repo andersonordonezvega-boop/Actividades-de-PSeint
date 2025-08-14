@@ -1,0 +1,25 @@
+Algoritmo PromedioVelocidad
+    Definir distancia1, distancia2, tiempo1, tiempo2, distanciaTotal, tiempoTotal, promedio Como Real
+    
+    Escribir "Ingrese la distancia recorrida por el carro 1 en km:"
+    Leer distancia1
+    
+    Escribir "Ingrese el tiempo empleado por el carro 1 en horas:"
+    Leer tiempo1
+    
+    Escribir "Ingrese la distancia recorrida por el carro 2 en km :"
+    Leer distancia2
+    
+    Escribir "Ingrese el tiempo empleado por el carro 2 en horas :"
+    Leer tiempo2
+    
+    distanciaTotal <- distancia1 + distancia2
+    tiempoTotal <- tiempo1 + tiempo2
+    
+    Si tiempoTotal <> 0 Entonces
+        promedio <- distanciaTotal / tiempoTotal
+        Escribir "El promedio de velocidad de los dos carros es: ", promedio, " km/h"
+    Sino
+        Escribir "Error: El tiempo total no puede ser cero."
+    FinSi
+FinAlgoritmo

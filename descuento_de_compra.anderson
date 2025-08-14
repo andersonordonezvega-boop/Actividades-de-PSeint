@@ -1,0 +1,9 @@
+Algoritmo descuento_de_compra
+	
+	// precio, descuento real
+	Escribir " escriba el total de la compra" 
+	Leer  precio
+	descuento <- precio*.20 
+	Escribir "el total a pagar es: ", precio-descuento
+	Escribir "el descuento del 20%: " descuento
+FinAlgoritmo

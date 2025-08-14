@@ -1,0 +1,39 @@
+Algoritmo promedio_Ventas
+	
+	Escribir   "El total de ventas del dia lunes: "
+	leer ventasLunes
+	Escribir   "El total de ventas del dia marte: "
+
+	Leer ventasMartes
+	
+	Escribir   "El total de ventas de dia miercoles"
+
+
+	Leer ventasMiercoles
+	
+	Escribir   "El total de ventas del dia jueves"
+
+	Leer ventasJueves
+	
+	Escribir   "El total de ventas del dia viernes "
+
+	Leer ventasViernes
+	
+	Escribir   "El total de ventas del dia sabado: "
+
+	Leer ventasSabado
+	
+	Escribir   "El total de ventas del dia domingo"
+	
+
+	Leer ventasDomingo
+
+	
+	
+	
+	totalVentas <- ventasLunes + ventasMartes + ventasMiercoles + ventasJueves + ventasViernes + ventasSabado + ventasDomingo
+    promedioVentas <- totalVentas / 7
+	
+    Escribir "El total de ventas de la semana es: ", totalVentas
+    Escribir "El promedio semanal de ventas es: ", promedioVentas
+FinAlgoritmo

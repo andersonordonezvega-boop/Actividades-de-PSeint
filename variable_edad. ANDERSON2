@@ -1,0 +1,10 @@
+Algoritmo variable_edad 
+	Definir  edad Como Caracter
+	Escribir  "la edad del clinete" 
+	Leer  edad
+	escribir  "la edad es de 21 años" 
+	
+	
+	
+	
+FinAlgoritmo

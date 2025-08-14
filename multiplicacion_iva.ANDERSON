@@ -1,0 +1,26 @@
+Algoritmo multiplicacion_iva
+	
+	Definir  cantidadProducto, precioproducto, total, totaliva Como Real
+	
+	Escribir "ingrese el valor de producto"
+	Leer  precioproducto
+	Escribir  "ingresar la cantidad de Producto"
+	Leer  cantidadProducto
+	
+	iva <- 0.19
+	
+	
+	total <- precioproducto * cantidadProducto
+	
+	totaliva <- total + ( total * iva)
+	
+	Escribir " "
+	Escribir "________   factura   ________"
+	Escribir " "
+	Escribir  "No. productos:" , cantidadProducto
+	Escribir "precio unidad:" precioproducto
+	Escribir  "total: " total 
+	Escribir "total + iva: ", totaliva
+	Escribir " "
+Escribir  "-gracias por tu compra-" 
+FinAlgoritmo

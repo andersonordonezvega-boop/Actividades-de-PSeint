@@ -1,0 +1,7 @@
+Algoritmo variable_precio
+	Definir  precio Como Real
+	Escribir "el precio del producto es" 
+	Escribir  "presio 5000 por unidad" 
+	
+	
+FinAlgoritmo

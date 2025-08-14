@@ -1,0 +1,13 @@
+algoritmo variable_nombre_apellido 
+	//1. 	defenir tipo de variable 
+	Escribir  "ingresa tu_ombre_personal" 
+	Escribir  "anderson" 
+	Escribir  "apellido_personal"
+	Escribir  "Ordoñez"
+	
+	//2. tomar datos  o asignacion de varibale 
+	Escribir "bienvenido"
+	//3. procesar datos 
+	//4. Mostrar resultado
+	Escribir  saludo
+FinAlgoritmo
