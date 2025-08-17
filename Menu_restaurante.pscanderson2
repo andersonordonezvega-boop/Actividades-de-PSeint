@@ -1,0 +1,113 @@
+Algoritmo Menu_restaurante
+	Definir menu, tipoPago  Como Caracter
+	Definir costosindescuento, totalcondescuento Como Real
+	definir bandejapaisa, spaguetti, arrozmixto, mute, jugodefruta,pepsi, cocacola, limonada como Entero
+	definir plato , bebida como entero
+	Definir precioplato Como Real
+	Definir preciobebida como real
+	
+	escribir "A continuacion les mostrare el menu completo para que pueda escoger"
+	
+	Escribir "                MENU                 "
+	escribir "        1. bandeja paisa             "
+	escribir "        2. spaguetti                 "
+	escribir "        3. arroz mixto               "
+	escribir "        4. mute                      "
+	
+	escribir "Digite el  numero  del plato que desee ordenar "
+	
+	Leer plato
+	
+	
+	si plato = 1 entonces 
+		escribir "a seleccionado bandeja paisa"
+	sino 
+		si plato = 2 entonces 
+			escribir "a seleccionado spaguetti"
+		SiNo
+			si plato = 3 Entonces
+				escribir "a seleccionado arroz mixto"
+			sino 
+				si plato = 4 entonces 
+					escribir "a seleccionado mute"
+				FinSi
+			FinSi
+		FinSi
+	FinSi
+	
+	escribir "digite el valor del plato escogido"
+	
+	leer precioplato
+	
+	escribir "A continuacion le mostrare las bebidas disponibles"
+	
+	
+	Escribir "                MENU                 "
+	escribir "        1. jugos de fruta            "
+	escribir "        2. pepsi                     "
+	escribir "        3. cocacola                  "
+	escribir "        4. limonada                  "
+	
+	escribir "Digite el  numero que indique la bebida que desee ordenar "
+	
+	Leer bebida
+	
+	
+	
+	si bebida  = 1 entonces 
+		escribir "A seleccionado jugo de fruta"
+	sino 
+		si bebida = 2 Entonces
+			escribir "A seleccionado pepsi"
+		sino 
+			si bebida = 3 entonces 
+				escribir "A seleccionado cocacola"
+			sino 
+				si bebida = 4 Entonces
+					Escribir "A selccionado limonada"
+				FinSi
+			FinSi
+		FinSi
+	FinSi
+	
+	escribir "digite el valor de la bebida escogida"
+	
+	leer preciobebida
+	
+	tipoPago<- efectivo
+	tipoPago<- Tarjetadecredito
+	tipoPago<- cheque
+	
+	escribir "Escriba el metodo de pago que va a utilizar"
+	escribir "efectivo"
+	escribir "tarjeta de credito"
+	escribir "cheque"
+	leer tipoPago
+	segun tipoPago Hacer
+		caso "efectivo":
+			descuento<- 0.010
+		    costosindescuento<- precioplato + preciobebida
+		caso "tarjeta de credito":
+			descuento<- 0.15
+			costosindescuento<- precioplato + preciobebida
+		caso "cheque":
+			descuento<- 0.20
+			costosindescuento<- precioplato + preciobebida
+		De Otro Modo:
+			escribir "no valido"
+	FinSegun
+	
+	totaldescuento<- costosindescuento * descuento
+	totalcondescuento<- costosindescuento - totaldescuento
+	
+	escribir "----------------FACTURA----------------"
+	escribir ". Plato seleccionado: " plato
+	escribir ". Bebida seleccionada: " bebida
+	escribir ". valor sin descuento: " costosindescuento
+	escribir ". descuento aplicado: " totaldescuento
+	escribir ". total con descuento aplicado: " totalcondescuento
+	escribir ". Tipo de pago: " tipoPago
+	
+	
+FinAlgoritmo
+
